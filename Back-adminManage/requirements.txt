@@ -16,3 +16,18 @@ pydantic>=2.7.0           # 数据校验库，定义请求 / 响应模型（app/
 
 # ---- 缓存 ----
 redis>=5.0.0              # Redis 客户端，用于缓存用户管理统计卡片数据
+
+# ---- Agent（AI 助手）----
+openai>=1.51.0            # OpenAI 官方 SDK；DeepSeek 为 OpenAI 兼容端点，流式调用 chat/completions（≥1.51 才解析 reasoning_content 思考字段）；同时复用其 embeddings 接口调用 DashScope 向量化
+
+# ---- Agent（AI 助手 LangChain 版）----
+langchain>=1.0            # LangChain 主包：init_chat_model 统一模型入口、create_agent 新版 Agent API、结构化输出策略（ToolStrategy / ProviderStrategy / AutoStrategy）
+langchain-deepseek>=1.0   # DeepSeek 官方 LangChain 集成（ChatDeepSeek）；流式 chunk 的 additional_kwargs.reasoning_content 即 DeepSeek 思考内容
+
+# ---- RAG 知识库 ----
+chromadb>=0.5.0           # 本地嵌入式向量库（PersistentClient 持久化），存储知识库切片向量
+pypdf>=4.0.0              # 解析 PDF 文档为纯文本
+python-docx>=1.1.0        # 解析 Word（.docx）文档为纯文本
+
+# ---- 配置 ----
+python-dotenv>=1.0.0      # 启动时加载 .env，避免每次手动设置 DASHSCOPE_API_KEY 等密钥

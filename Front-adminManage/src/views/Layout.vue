@@ -25,6 +25,18 @@
           <el-icon><Document /></el-icon>
           <span>文章列表</span>
         </el-menu-item>
+        <el-menu-item index="/agent">
+          <el-icon><ChatDotRound /></el-icon>
+          <span>AI助手--原生</span>
+        </el-menu-item>
+        <el-menu-item index="/agent-langchain">
+          <el-icon><MagicStick /></el-icon>
+          <span>AI助手--langchain</span>
+        </el-menu-item>
+        <el-menu-item index="/knowledge">
+          <el-icon><Collection /></el-icon>
+          <span>知识库</span>
+        </el-menu-item>
       </el-menu>
     </aside>
 
@@ -60,7 +72,9 @@ import { useRoute, useRouter } from 'vue-router'
 import { ElMessage } from 'element-plus'
 import {
   ArrowDown,
+  ChatDotRound,
   Document,
+  MagicStick,
   SwitchButton,
   User,
   UserFilled,

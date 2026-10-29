@@ -8,7 +8,7 @@ from sqlalchemy import text
 
 from app.config import DB_HOST, DB_NAME, DB_PASSWORD, DB_PORT, DB_USER
 from app.database import Base, SessionLocal, engine
-from app.models import Admin, Article, User
+from app.models import Admin, Article, KnowledgeDocument, User
 from app.security import encrypt_password, hash_password
 
 ADMIN_USERNAME = "admin"

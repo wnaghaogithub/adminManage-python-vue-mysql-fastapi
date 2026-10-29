@@ -25,6 +25,24 @@ const routes = [
         component: () => import('../views/ArticleManage.vue'),
         meta: { title: '文章列表', requiresAuth: true },
       },
+      {
+        path: 'agent',
+        name: 'agent',
+        component: () => import('../views/agent/AgentChat.vue'),
+        meta: { title: 'AI助手--原生', requiresAuth: true },
+      },
+      {
+        path: 'agent-langchain',
+        name: 'agent-langchain',
+        component: () => import('../views/AI助手langchain/AgentLangchainChat.vue'),
+        meta: { title: 'AI助手--langchain', requiresAuth: true },
+      },
+      {
+        path: 'knowledge',
+        name: 'knowledge',
+        component: () => import('../views/knowledge/KnowledgeManage.vue'),
+        meta: { title: '知识库', requiresAuth: true },
+      },
     ],
   },
 ]
